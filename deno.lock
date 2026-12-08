@@ -3,16 +3,16 @@
   "specifiers": {
     "jsr:@std/dotenv@~0.225.8": "0.225.8",
     "npm:@prisma/adapter-pg@^7.10.1": "7.10.1",
-    "npm:@prisma/client@^7.10.1": "7.10.1_prisma@7.10.1_@types+node@26.6.5_@types+react@19.3.0_react@19.3.1_react-dom@19.3.1",
+    "npm:@prisma/client@^7.10.1": "7.10.1_prisma@7.10.1__@types+node@26.6.5__@types+react@19.3.0__react@19.3.1__react-dom@19.3.1___react@19.3.1_@types+node@26.6.5_@types+react@19.3.0_react@19.3.1_react-dom@19.3.1__react@19.3.1",
     "npm:@sentry/cli@^3.8.2": "3.8.2",
     "npm:@sentry/deno@^11.23.0": "11.23.0",
-    "npm:bullmq@^6.7.10": "6.7.12_ioredis@6.0.0",
+    "npm:bullmq@^6.7.12": "6.7.13_ioredis@6.0.0",
     "npm:cat-loggr@^1.2.2": "1.2.2",
     "npm:discord-api-types@~0.38.62": "0.38.62",
     "npm:discord.js@^14.28.1": "14.28.1",
     "npm:ioredis@6": "6.0.0",
     "npm:parse-duration@^2.1.11": "2.1.11",
-    "npm:prisma@^7.10.1": "7.10.1_@types+node@26.6.5_@types+react@19.3.0_react@19.3.1_react-dom@19.3.1",
+    "npm:prisma@^7.10.1": "7.10.1_@types+node@26.6.5_@types+react@19.3.0_react@19.3.1_react-dom@19.3.1__react@19.3.1",
     "npm:slash-create@^7.1.0": "7.1.0_fastify@5.12.8",
     "npm:slash-up@^1.4.2": "1.4.2_fastify@5.10.0"
   },
@@ -309,7 +309,7 @@
     "@prisma/client-runtime-utils@7.10.1": {
       "integrity": "sha512-AzoATVIgmO3lcZfM443+9SI7+cyLMW2+Psw4op8WQHpHvHCX//CKxv8fwhiL0yGWF8DjdQrFewxrZo5McBdB8g=="
     },
-    "@prisma/client@7.10.1_prisma@7.10.1_@types+node@26.6.5_@types+react@19.3.0_react@19.3.1_react-dom@19.3.1": {
+    "@prisma/client@7.10.1_prisma@7.10.1__@types+node@26.6.5__@types+react@19.3.0__react@19.3.1__react-dom@19.3.1___react@19.3.1_@types+node@26.6.5_@types+react@19.3.0_react@19.3.1_react-dom@19.3.1__react@19.3.1": {
       "integrity": "sha512-5tgAbFGh//zVOC6WPNVgziOErJHYkUE+wmqCwbIyq6IrTXUYtv9y2iBFGh/Owo99Mx0+cr0j1FOrxkYBMuyhaQ==",
       "dependencies": [
         "@prisma/client-runtime-utils",
@@ -405,7 +405,7 @@
         "proper-lockfile"
       ]
     },
-    "@prisma/studio-core@0.33.0_@types+react@19.3.0_react@19.3.1_react-dom@19.3.1": {
+    "@prisma/studio-core@0.33.0_@types+react@19.3.0_react@19.3.1_react-dom@19.3.1__react@19.3.1": {
       "integrity": "sha512-V2fX/nKEymNTrHXwfP26PGjoLStO35Ogu+ex7CFJbLrMYEcZxxZpiSNOs7px23Hk5mzLWvM5RsqG6Ka+rha+wg==",
       "dependencies": [
         "@radix-ui/react-toggle",
@@ -437,7 +437,7 @@
         "@types/react"
       ]
     },
-    "@radix-ui/react-primitive@2.1.3_@types+react@19.3.0_react@19.3.1_react-dom@19.3.1": {
+    "@radix-ui/react-primitive@2.1.3_@types+react@19.3.0_react@19.3.1_react-dom@19.3.1__react@19.3.1": {
       "integrity": "sha512-m9gTwRkhy2lvCPe6QJp4d3G1TYEUHn/FzJUtq9MjH46an1wJU+GdoGC5VLof8RX8Ft/DlpshApkhswDLZzHIcQ==",
       "dependencies": [
         "@radix-ui/react-slot",
@@ -460,7 +460,7 @@
         "@types/react"
       ]
     },
-    "@radix-ui/react-toggle@1.1.10_@types+react@19.3.0_react@19.3.1_react-dom@19.3.1": {
+    "@radix-ui/react-toggle@1.1.10_@types+react@19.3.0_react@19.3.1_react-dom@19.3.1__react@19.3.1": {
       "integrity": "sha512-lS1odchhFTeZv3xwHH31YPObmJn8gOg7Lq12inrr0+BH/l3Tsq32VfjqH1oh80ARM3mlkfMic15n0kg4sD1poQ==",
       "dependencies": [
         "@radix-ui/primitive",
@@ -850,8 +850,8 @@
     "buffer-from@1.1.2": {
       "integrity": "sha512-E+XQCRwSbaaiChtv6k6Dwgc+bx+Bs6vuKJHHl5kox/BaKbhiXzqQOwK4cO22yElGp2OCmjwVhT3HmxgyPGnJfQ=="
     },
-    "bullmq@6.7.12_ioredis@6.0.0": {
-      "integrity": "sha512-BX/l7E8qRIT1XEhi6rPBdK5o8Es1UsuDi3mFCJBOaPXg1YYmGg19gthPn1U0dI0D/NUv6npVxSk9kEosrFmM6A==",
+    "bullmq@6.7.13_ioredis@6.0.0": {
+      "integrity": "sha512-j+aacyKNmR0LJReD/IKgsWWTeM74oI40rj/fwhloKPWqaXwp/yO4DePlMiV7UuewqCf8rLO70ymdbaGpoh14fw==",
       "dependencies": [
         "cron-parser",
         "ioredis",
@@ -1591,7 +1591,7 @@
     "postgres@3.4.7": {
       "integrity": "sha512-Jtc2612XINuBjIl/QTWsV5UvE8UHuNblcO3vVADSrKsrc6RqGX6lOW1cEo3CM2v0XG4Nat8nI+YM7/f26VxXLw=="
     },
-    "prisma@7.10.1_@types+node@26.6.5_@types+react@19.3.0_react@19.3.1_react-dom@19.3.1": {
+    "prisma@7.10.1_@types+node@26.6.5_@types+react@19.3.0_react@19.3.1_react-dom@19.3.1__react@19.3.1": {
       "integrity": "sha512-GoVeErHGGtsSjsflQ1r2BA3RKTXtxNraQJz8OLkLhoLr7OgCscdx4qw4WMM4HnERYc+a1cq2VnMNbep+vOjNcQ==",
       "dependencies": [
         "@prisma/config",
@@ -1914,7 +1914,7 @@
       "npm:@prisma/client@^7.10.1",
       "npm:@sentry/cli@^3.8.2",
       "npm:@sentry/deno@^11.23.0",
-      "npm:bullmq@^6.7.10",
+      "npm:bullmq@^6.7.12",
       "npm:cat-loggr@^1.2.2",
       "npm:discord-api-types@~0.38.62",
       "npm:discord.js@^14.28.1",
