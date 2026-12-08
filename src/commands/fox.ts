@@ -7,13 +7,17 @@ import {
 import client from "../client.ts";
 
 const headpatResponses = [
-  "nya!",
-  "*purrrr*",
-  "mew~",
-  "Hehe, thanks!",
+  "yip!",
+  "*tail wags*",
+  "*happy fox noises*",
+  "ehehe, thank you~",
   "more headpats, pwease~",
+  "*leans into it*",
 ];
 const headpatFailThreshold = 0.1;
+
+const pick = <T>(items: T[]): T =>
+  items[Math.floor(Math.random() * items.length)];
 
 export class Ping extends SlashCommand {
   public constructor(creator: SlashCreator) {
@@ -25,7 +29,7 @@ export class Ping extends SlashCommand {
 
   public override async run(ctx: CommandContext): Promise<void> {
     await ctx.sendFollowUp(
-      `Pong! ^._.^, my latency to Discord is \`${client.ws.ping}ms\`!`,
+      `Pong! *jingles keys* My latency to Discord is \`${client.ws.ping}ms\`~`,
     );
   }
 }
@@ -48,35 +52,35 @@ export class Headpat extends SlashCommand {
 
   public override async run(ctx: CommandContext): Promise<void> {
     if (!ctx.options.user) {
-      await ctx.sendFollowUp(
-        headpatResponses[Math.floor(Math.random() * headpatResponses.length)],
-      );
-    } else {
-      if (Math.random() < headpatFailThreshold) {
-        await ctx.sendFollowUp(
-          `nyoo, <@${ctx.options.user}> doesn't need headpat nyow~`,
-        );
-      } else {
-        await ctx.send(
-          `<@${ctx.options.user}>, *${
-            "pat".padStart(Math.floor(Math.random() * 3) * 3, "pat")
-          }*`,
-        );
-      }
+      await ctx.sendFollowUp(pick(headpatResponses));
+      return;
     }
+
+    if (Math.random() < headpatFailThreshold) {
+      await ctx.sendFollowUp(
+        `nuh uh, <@${ctx.options.user}> has been a brat. no headpats for them~`,
+      );
+      return;
+    }
+
+    await ctx.send(
+      `<@${ctx.options.user}>, *${
+        "pat".padStart(Math.floor(Math.random() * 3) * 3, "pat")
+      }*`,
+    );
   }
 }
 
-export class Hr extends SlashCommand {
+export class Boop extends SlashCommand {
   public constructor(creator: SlashCreator) {
     super(creator, {
-      name: "hr",
-      description: "The issue you're reporting",
+      name: "boop",
+      description: "Boop someone's snoot",
       options: [
         {
-          type: CommandOptionType.STRING,
-          name: "report",
-          description: "The issue you're reporting",
+          type: CommandOptionType.USER,
+          name: "user",
+          description: "The user to boop",
           required: true,
         },
       ],
@@ -84,8 +88,6 @@ export class Hr extends SlashCommand {
   }
 
   public override async run(ctx: CommandContext): Promise<void> {
-    await ctx.sendFollowUp(
-      "Thank nyu for reporting this issue! After extensive investigation, we've detewminyed that you should go seek thewapy. nya~",
-    );
+    await ctx.send(`*boops <@${ctx.options.user}>'s snoot* :3`);
   }
 }

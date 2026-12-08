@@ -24,7 +24,7 @@ COPY --from=builder /app .
 COPY --from=builder /deno-dir /deno-dir
 RUN chown -R deno node_modules
 
-# Run Raboneko
+# Run Lockfox
 USER deno
 EXPOSE 3000/tcp
 ENV HEALTH_PORT="3000"

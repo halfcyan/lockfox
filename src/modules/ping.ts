@@ -2,20 +2,20 @@ import client from "../client.ts";
 import { Events } from "discord.js";
 
 const mentionedResponses = [
-  "nyes?",
+  "yip?",
   "hewwo~",
   "oww, that was loud >_<",
-  "your friendly robot neko, at your service :3",
-  "nya?!",
+  "your friendly keyholder fox, at your service :3",
+  "*jingles keys*",
   "huh?",
-  "*runs with toast in mouth*",
-  "how are nyu?",
+  "no, you can't have the key~",
+  "*hides the key in my tail*",
+  "how's the cage treating you? :3",
   "hai!",
-  "gmeow~",
-  "*runs away with krane*",
+  "*ears perk up*",
   "beep!",
   "boop!",
-  "mreow~ :3",
+  "you rang? ;3",
   "hiiiiii",
 ];
 

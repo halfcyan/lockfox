@@ -27,7 +27,7 @@ export class Modmail extends SlashCommand {
       throw new Error("Moderators channel is not sendable");
     }
 
-    const embed = new EmbedBuilder().setTitle("New Modmail~")
+    const embed = new EmbedBuilder().setTitle("New Modmail")
       .setDescription(ctx.options.message)
       .setAuthor({
         name: ctx.member?.displayName ?? ctx.user.globalName ??
@@ -53,7 +53,7 @@ export class Modmail extends SlashCommand {
     });
 
     await ctx.sendFollowUp(
-      "Thank nyu! I ran over to the moderators and delivered your message~",
+      "Got it! I scampered over to the moderators and delivered your message~",
     );
   }
 }

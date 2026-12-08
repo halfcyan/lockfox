@@ -8,14 +8,13 @@ import { GatewayDispatchEvents } from "discord.js";
 import CatLoggr from "cat-loggr";
 import client from "./client.ts";
 import "./scheduler.ts";
-import RaboSlashCreator from "./creator.ts";
+import LockfoxSlashCreator from "./creator.ts";
 import * as http from "http";
-import { handleGitHubWebhook } from "./modules/github.ts";
 
 const logger = new CatLoggr().setLevel(
   process.env.COMMANDS_DEBUG === "true" ? "debug" : "info",
 );
-const creator = new RaboSlashCreator({
+const creator = new LockfoxSlashCreator({
   applicationID: process.env.DISCORD_APP_ID!,
   publicKey: process.env.DISCORD_PUBLIC_KEY!,
   token: process.env.DISCORD_BOT_TOKEN!,
@@ -41,10 +40,6 @@ creator.on(
 
 http
   .createServer((req, res) => {
-    if (req.url?.split("?")[0] === "/github/webhook") {
-      void handleGitHubWebhook(req, res);
-      return;
-    }
     if (client.isReady()) {
       res.writeHead(200);
     } else {
@@ -70,8 +65,5 @@ http
 
 import "./modules/ping.ts";
 import "./modules/guildMemberAdd.ts";
-import "./modules/funAI.ts";
-import "./modules/support.ts";
+import "./modules/reactions.ts";
 import "./modules/logger.ts";
-import "./modules/wraps.ts";
-import "./modules/voiceTranscribe/index.ts";

@@ -39,11 +39,11 @@ export class TimeoutSelf extends SlashCommand {
 
     const time = new Date(Date.now() + delay);
 
-    await member.timeout(delay, "Self-timeout via Raboneko");
+    await member.timeout(delay, "Self-timeout via Lockfox");
     await ctx.sendFollowUp(
-      `You have been self-timedout for ${ctx.options.duration}. I'll see you again <t:${
+      `Locked out for ${ctx.options.duration}~ I'll hold onto the key until <t:${
         Math.trunc(time.getTime() / 1000)
-      }:R>~`,
+      }:R> :3`,
     );
   }
 }

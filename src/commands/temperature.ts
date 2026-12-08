@@ -49,7 +49,7 @@ export class Temperature extends SlashCommand {
     });
   }
 
-  public async run(ctx: CommandContext): Promise<void> {
+  public override async run(ctx: CommandContext): Promise<void> {
     const value = ctx.options.value as number;
     const from = ctx.options.from as TemperatureUnit;
 
@@ -66,7 +66,7 @@ export class Temperature extends SlashCommand {
 
     if (to === from) {
       await ctx.sendFollowUp(
-        `Nyu~ it's already in ${
+        `Silly, it's already in ${
           formatTemperatureUnit(to, true)
         }! Did you think I wouldn't notice? :3`,
       );
@@ -76,7 +76,7 @@ export class Temperature extends SlashCommand {
     const celsius = convertToCelsius(value, from);
     if (celsius < -273.15) {
       await ctx.sendFollowUp(
-        "Nyu~ that temperature is below absolute zero, which is physically impossible! :<",
+        "That's below absolute zero, which is physically impossible! Even my cold heart can't get that low :<",
       );
       return;
     }

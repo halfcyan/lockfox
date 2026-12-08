@@ -9,7 +9,7 @@ import {
   TextInputStyle,
 } from "slash-create";
 import parse from "parse-duration";
-import raboneko from "../client.ts";
+import discord from "../client.ts";
 import { client } from "../prisma.ts";
 import {
   ActionRowBuilder,
@@ -44,10 +44,10 @@ export const handleReminderEvent = async (
   );
 
   const channel =
-    (await raboneko.channels.fetch(reminder.channelID)) as TextChannel;
+    (await discord.channels.fetch(reminder.channelID)) as TextChannel;
   const message = await channel.send({
     content:
-      `Gmeow <@${reminder.userID}>! Just wanted to remind you to \`${reminder.content}\`, nya~ Don't forget to take care of it, okie? :3`,
+      `Yip yip, <@${reminder.userID}>! Just wanted to remind you to \`${reminder.content}\`~ Don't forget, okie? :3`,
     components: [buttonRow],
   });
 
@@ -195,7 +195,7 @@ export default class Remind extends SlashCommand {
 
         if (reminders.length === 0) {
           await ctx.sendFollowUp(
-            "Nyu have no reminders, looks like someone's all caught up :3",
+            "You have no reminders, looks like someone's all caught up :3",
           );
           return;
         }
@@ -228,7 +228,7 @@ export default class Remind extends SlashCommand {
         });
 
         if (!reminder) {
-          await ctx.sendFollowUp("Nyo reminder could be found");
+          await ctx.sendFollowUp("I couldn't find that reminder");
         } else {
           await client.reminder.delete({
             where: {
@@ -252,7 +252,7 @@ export default class Remind extends SlashCommand {
 
     if (ctx.user.id !== reminder.userID) {
       await ctx.sendFollowUp({
-        content: "This snooze button is not for you, sorry!",
+        content: "Paws off, this snooze button isn't yours!",
         ephemeral: true,
       });
       return;

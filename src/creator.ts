@@ -16,13 +16,10 @@ const getFiles = async (folderPath: string): Promise<string[]> => {
   return files;
 };
 
-export default class RaboSlashCreator extends SlashCreator {
+export default class LockfoxSlashCreator extends SlashCreator {
   // Currently, the SlashCreator's implementation of loading commands takes the
-  // default export of a module and no more. However, since Raboneko's legacy
-  // codebase uses DiscordX, which allows for registering multiple commands on
-  // a single class, we definitely don't want to create a separate module for
-  // every command it has, especially considering there are three commands that
-  // are just simple text responses. So, override the command loading
+  // default export of a module and no more. We want to group several small
+  // commands in one module (like the fox ones), so override the command loading
   // implementation to check if there is either a default export or multiple
   // exports, and load them based on that.
   public override async registerCommandsIn(
