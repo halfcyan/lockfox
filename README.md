@@ -11,7 +11,8 @@ A keyholder fox assistant for a furry chastity Discord server.
 - `/temperature`: convert between Celsius, Fahrenheit, and Kelvin
 - `/ping`, `/headpat`, `/boop`
 
-It also welcomes new members, logs edits/deletes/joins/leaves to a logging
+It kicks accounts younger than a week when they join (it DMs them first and
+needs the Kick Members permission), welcomes everyone else, logs edits/deletes/joins/leaves to a logging
 channel, and answers when you ping it.
 
 ## Installation
