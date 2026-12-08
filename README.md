@@ -1,6 +1,6 @@
 # lockfox
 
-A keyholder fox assistant for a furry chastity Discord server.
+A keyholder fox assistant
 
 ## Commands
 
